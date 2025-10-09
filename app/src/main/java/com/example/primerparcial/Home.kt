@@ -32,10 +32,6 @@ import androidx.navigation.compose.rememberNavController
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-
-
-
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun Home(navController: NavController, usuario:Usuario){
